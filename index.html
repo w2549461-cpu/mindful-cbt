@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f3" />
+    <title>Mindful — Cognitive Behavioral Therapy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23dfeadf'/%3E%3Cpath d='M16 25V14M16 17c-5-1-7-4-7-8 5 0 7 3 7 8Zm0 4c5-1 7-4 7-8-5 0-7 3-7 8Z' fill='none' stroke='%235e7d70' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Mindful home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 27V15M16 18c-5.2 0-8.5-3.3-8.5-8.5C12.7 9.5 16 12.8 16 18Zm0 4c5.2 0 8.5-3.3 8.5-8.5C19.3 13.5 16 16.8 16 22Z"/></svg>
+        </span>
+        <span>mindful</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#" data-view="home">
+          <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10M9.5 20v-6h5v6"/></svg>
+          <span>Overview</span>
+        </a>
+        <a class="nav-item" href="#" data-view="journal">
+          <svg viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v16H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 17h12M8 7h7M8 11h5"/></svg>
+          <span>Journal</span>
+          <span class="nav-badge">3</span>
+        </a>
+        <a class="nav-item" href="#" data-view="exercises">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-5"/></svg>
+          <span>Exercises</span>
+        </a>
+        <a class="nav-item" href="#" data-view="insights">
+          <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          <span>Insights</span>
+        </a>
+        <a class="nav-item" href="#" data-view="resources">
+          <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/><path d="M12 11v6M12 7.5v.5"/></svg>
+          <span>Resources</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" id="supportBtn">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.7 2.2c-.8.4-1.2 1-1.2 1.8M12 16.5v.1"/></svg>
+          <span>Get support</span>
+        </button>
+        <button class="profile" aria-label="Open profile">
+          <span class="avatar">AM</span>
+          <span class="profile-copy"><strong>Alex Morgan</strong><small>Free plan</small></span>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div>
+          <p class="eyebrow">Tuesday, December 11</p>
+          <h1>Good morning, Alex</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" id="notifyBtn" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="primary-button" id="checkInBtn">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            Daily check-in
+          </button>
+        </div>
+      </header>
+
+      <section class="content">
+        <article class="hero-card">
+          <div class="hero-copy">
+            <span class="hero-label"><span></span> TODAY’S FOCUS</span>
+            <h2>Challenge the thought.<br />Choose a kinder response.</h2>
+            <p>Notice the thought patterns that shape how you feel, then learn to respond with more balance.</p>
+            <button class="text-button" id="startExerciseBtn">
+              Start today’s exercise
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+            <div class="hills hill-back"></div>
+            <div class="hills hill-front"></div>
+            <div class="path"></div>
+          </div>
+        </article>
+
+        <div class="dashboard-grid">
+          <section class="card mood-card">
+            <div class="card-header">
+              <div>
+                <p class="card-kicker">MOOD CHECK-IN</p>
+                <h3>How are you feeling?</h3>
+              </div>
+              <button class="more-button" aria-label="Mood options">•••</button>
+            </div>
+            <div class="mood-options" role="radiogroup" aria-label="Choose your mood">
+              <button class="mood-option" role="radio" aria-checked="false" data-mood="Very low">
+                <span class="mood-face face-low">⌢</span><small>Very low</small>
+              </button>
+              <button class="mood-option" role="radio" aria-checked="false" data-mood="Low">
+                <span class="mood-face">—</span><small>Low</small>
+              </button>
+              <button class="mood-option" role="radio" aria-checked="false" data-mood="Okay">
+                <span class="mood-face face-okay">•‿•</span><small>Okay</small>
+              </button>
+              <button class="mood-option" role="radio" aria-checked="false" data-mood="Good">
+                <span class="mood-face face-good">⌣</span><small>Good</small>
+              </button>
+              <button class="mood-option" role="radio" aria-checked="false" data-mood="Great">
+                <span class="mood-face face-great">◡</span><small>Great</small>
+              </button>
+            </div>
+            <div class="mood-footer">
+              <span id="moodStatus">Tap to record your mood</span>
+              <button id="saveMood" disabled>Save</button>
+            </div>
+          </section>
+
+          <section class="card week-card">
+            <div class="card-header">
+              <div>
+                <p class="card-kicker">YOUR WEEK</p>
+                <h3>Mood pattern</h3>
+              </div>
+              <button class="week-select" id="weekSelect">This week <span>⌄</span></button>
+            </div>
+            <div class="chart" aria-label="Mood trend this week">
+              <div class="chart-lines"><span></span><span></span><span></span><span></span></div>
+              <svg viewBox="0 0 420 145" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f0a86b" stop-opacity=".28"/>
+                    <stop offset="100%" stop-color="#f0a86b" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="chart-area" d="M15 108 C45 105 55 76 82 82 S125 116 150 98 S190 54 220 68 S260 100 290 82 S335 35 358 50 S390 75 405 58 L405 145 L15 145 Z"/>
+                <path class="chart-line" d="M15 108 C45 105 55 76 82 82 S125 116 150 98 S190 54 220 68 S260 100 290 82 S335 35 358 50 S390 75 405 58"/>
+              </svg>
+              <div class="chart-days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+            </div>
+          </section>
+
+          <section class="card exercise-card">
+            <div class="card-header">
+              <div>
+                <p class="card-kicker">CONTINUE EXERCISE</p>
+                <h3>Thought reframing</h3>
+              </div>
+              <span class="progress-ring" style="--progress: 68">68%</span>
+            </div>
+            <div class="exercise-progress"><span></span></div>
+            <p class="exercise-meta">Step 3 of 5 · 4 min left</p>
+            <button class="continue-button" id="continueBtn">Continue <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          </section>
+
+          <section class="card streak-card">
+            <div class="card-header">
+              <div>
+                <p class="card-kicker">DAILY PRACTICE</p>
+                <h3>Current streak</h3>
+              </div>
+            </div>
+            <div class="streak-content">
+              <div class="flame" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M27.5 4.5c1.5 8-5 9.5-2 16.5 2.5-1.5 4-4 4.5-7.5 5.5 4.5 8.5 10 7 16.5C35.3 37.5 29 42 24 42s-11.3-4.5-13-12c-1.5-6.5 2.5-12.5 7.5-16.5-.5 5 1 8.5 4 10.5-1-7 5-10.5 5-19.5Z"/></svg>
+              </div>
+              <div><strong>7</strong><span>days</span></div>
+              <div class="streak-days" aria-label="Seven day streak">
+                <span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="today"></span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <p class="card-kicker">DAILY CHECK-IN</p>
+        <h2 id="modalTitle">What’s on your mind?</h2>
+        <textarea id="journalText" placeholder="Write freely..."></textarea>
+        <div class="modal-actions">
+          <button class="secondary-button" id="cancelModal">Cancel</button>
+          <button class="primary-button" id="saveJournal">Save entry</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
